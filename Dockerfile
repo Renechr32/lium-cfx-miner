@@ -6,8 +6,8 @@ WORKDIR /miner
 
 ENV HOST="https://github.com"
 ENV RIGEL_VER="1.23.2"
-ENV SRB_VER="3.9.9"
-ENV SRB_VER_DASH="3-9-9"
+ENV SRB_VER="4.0.0"
+ENV SRB_VER_DASH="4-0-0"
 
 RUN wget -q "${HOST}/rigelminer/rigel/releases/download/${RIGEL_VER}/rigel-${RIGEL_VER}-linux.tar.gz" && \
     tar -xzf "rigel-${RIGEL_VER}-linux.tar.gz" --strip-components=1 && \
